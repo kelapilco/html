@@ -3,10 +3,48 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi página básica</title>
+    <title>Página con CSS</title>
+    <style>
+        /* Estilos generales */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Encabezado */
+        h1 {
+            color: #0066cc;
+            text-align: center;
+        }
+
+        /* Párrafos */
+        p {
+            font-size: 18px;
+            line-height: 1.5;
+        }
+
+        /* Botón */
+        .boton {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #0066cc;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+
+        .boton:hover {
+            background-color: #004999;
+        }
+    </style>
 </head>
 <body>
-    <h1>¡Hola, mundo!</h1>
-    <p>Este es un ejemplo de un HTML básico.</p>
+    <h1>Bienvenido a mi página con CSS</h1>
+    <p>Este es un ejemplo de cómo agregar estilos directamente dentro del HTML usando la etiqueta <code>&lt;style&gt;</code>.</p>
+    <a href="#" class="boton">Haz clic aquí</a>
 </body>
 </html>
